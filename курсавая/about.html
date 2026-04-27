@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О проекте</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="geo-circle-1"></div>
+  <div class="geo-circle-2"></div>
+  <div class="geo-square"></div>
+  <div class="geo-triangle"></div>
+  <div class="geo-line-1"></div>
+  <div class="geo-dot"></div>
+
+  <header>
+    <div class="logo">Посещаемость</div>
+    <nav>
+      <a href="index.html" >Журнал</a>
+      <a href="form.html" >Добавить</a>
+      <a href="stats.html" >Статистика</a>
+      <a href="about.html" class="active">О проекте</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1 class="page-title">О проекте</h1>
+
+    <div class="about-section">
+      <h2>Что это за приложение</h2>
+      <p>Это веб-приложение для учёта и мониторинга посещаемости студентов. С его помощью можно добавлять записи о том, кто присутствовал на занятии, а кто нет, фильтровать список по группе и статусу, а также смотреть статистику.</p>
+      <p>Все данные сохраняются в localStorage браузера, поэтому информация не теряется при закрытии или обновлении страницы.</p>
+    </div>
+
+    <div class="about-section">
+      <h2>Об авторе</h2>
+      <table class="author-table">
+        <tr><td>Имя:</td><td><strong>Иванов Никита Денисович</strong></td></tr>
+        <tr><td>Группа:</td><td>ТИС-13, 2 курс</td></tr>
+        <tr><td>Email:</td><td><a href="mailto:ivanovnik07062008@gmail.com" style="color:#2e80ce">ivanovnik07062008@gmail.com</a></td></tr>
+        <tr><td>GitHub:</td><td><a href="https://github.com/Ni1kita/projectcolledge" style="color:#2e80ce" target="_blank">github.com/Ni1kita/projectcolledge</a></td></tr>
+      </table>
+    </div>
+
+    <div class="about-section">
+      <h2>Как пользоваться</h2>
+      <ul>
+        <li>Нажмите "Добавить" в меню, чтобы создать новую запись о посещении.</li>
+        <li>Заполните все обязательные поля: имя студента, группу, предмет и дату.</li>
+        <li>Выберите статус — присутствовал или отсутствовал. Можно добавить примечание.</li>
+        <li>Нажмите "Сохранить" — запись появится в журнале на главной странице.</li>
+        <li>Чтобы изменить статус, переключите тогл прямо в таблице — сохранится автоматически.</li>
+        <li>Чтобы удалить запись, нажмите кнопку "Удалить" и подтвердите действие.</li>
+        <li>Используйте поиск и фильтры над таблицей для быстрого поиска нужных записей.</li>
+        <li>На странице "Статистика" можно посмотреть процент посещаемости по группам и предметам.</li>
+      </ul>
+    </div>
+
+    <div class="about-section">
+      <h2>Технологии</h2>
+      <p>HTML5, CSS3 (Flexbox, Grid, адаптивная вёрстка), JavaScript ES6, localStorage.</p>
+      <p>Шрифт: Roboto (Google Fonts). Сторонние библиотеки и фреймворки не использовались.</p>
+    </div>
+  </div>
+
+  
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-logo">Посещаемость</div>
+        <p class="footer-desc">Система учёта и мониторинга посещаемости студентов. Данные хранятся локально в браузере.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-heading">Навигация</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Журнал</a></li>
+          <li><a href="form.html">Добавить запись</a></li>
+          <li><a href="stats.html">Статистика</a></li>
+          <li><a href="about.html">О проекте</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-heading">Автор</div>
+        <ul class="footer-links">
+          <li>Иванов Никита Денисович</li>
+          <li>Группа ТИС-13</li>
+          <li><a href="mailto:student@example.com">student@example.com</a></li>
+          <li><a href="https://github.com/Ni1kita/projectcolledge" target="_blank">github.com/Ni1kita/projectcolledge</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Система учёта посещаемости</span>
+      <span>HTML5 &nbsp;·&nbsp; CSS3 &nbsp;·&nbsp; JavaScript</span>
+    </div>
+  </footer>
+</body>
+</html>

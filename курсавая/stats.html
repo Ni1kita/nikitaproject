@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Статистика</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="geo-circle-1"></div>
+  <div class="geo-circle-2"></div>
+  <div class="geo-square"></div>
+  <div class="geo-triangle"></div>
+  <div class="geo-line-1"></div>
+  <div class="geo-dot"></div>
+
+  <header>
+    <div class="logo">Посещаемость</div>
+    <nav>
+      <a href="index.html" >Журнал</a>
+      <a href="form.html" >Добавить</a>
+      <a href="stats.html" class="active">Статистика</a>
+      <a href="about.html" >О проекте</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1 class="page-title">Статистика посещаемости</h1>
+
+    <div class="stats">
+      <div class="stat-box">
+        <div class="number" id="statTotal">0</div>
+        <div class="label">Всего записей</div>
+      </div>
+      <div class="stat-box green">
+        <div class="number" id="statPresent">0</div>
+        <div class="label">Присутствовали</div>
+      </div>
+      <div class="stat-box red">
+        <div class="number" id="statAbsent">0</div>
+        <div class="label">Отсутствовали</div>
+      </div>
+      <div class="stat-box blue">
+        <div class="number" id="statRate">0%</div>
+        <div class="label">Посещаемость</div>
+      </div>
+    </div>
+
+    <div class="stats-section">
+      <h2>По группам</h2>
+      <div id="groupBars"></div>
+    </div>
+
+    <div class="stats-section">
+      <h2>По предметам</h2>
+      <div id="subjectBars"></div>
+    </div>
+  </div>
+
+    <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/stats.js"></script>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-logo">Посещаемость</div>
+        <p class="footer-desc">Система учёта и мониторинга посещаемости студентов. Данные хранятся локально в браузере.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-heading">Навигация</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Журнал</a></li>
+          <li><a href="form.html">Добавить запись</a></li>
+          <li><a href="stats.html">Статистика</a></li>
+          <li><a href="about.html">О проекте</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-heading">Автор</div>
+        <ul class="footer-links">
+          <li>Иванов Никита Денисович</li>
+          <li>Группа 13-ТИС</li>
+          <li><a href="ivanovnik07062008@gmail.com">ivanovnik07062008@gmail.com</a></li>
+          <li><a href="https://github.com/Ni1kita/projectcolledge" target="_blank">github.com/Ni1kita/projectcolledge</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Система учёта посещаемости</span>
+      <span>HTML5 &nbsp;·&nbsp; CSS3 &nbsp;·&nbsp; JavaScript</span>
+    </div>
+  </footer>
+</body>
+</html>
